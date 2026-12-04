@@ -13,8 +13,14 @@ away from UX. Round 3 challenges are chosen by the assessor, not by him (his cat
 - Repetition and having no say in the work drain him fastest.
 - Gets energy from solo projects and from small teams with a shared goal.
 
-## Round 2: how he solves problems
-(not yet)
+## Round 2: how he solves problems (done 4 Dec)
+- Tracked down a missing item at work: tried the obvious fixes first, then went where it had to pass through and
+  found it by spotting the one thing whose timing didn't fit.
+- With something unfamiliar, asks what the basics are and looks for patterns he knows from similar things (like
+  mechanics that carry over between games).
+- Learns by watching first, guessing how it works, then testing it by doing.
+- When a guess is wrong, works out why and adjusts.
+- In groups: "supportive leading", comes up with the plan of action or suggests changes that help the group.
 
 ## Round 3: ability sampler
 (not yet)
