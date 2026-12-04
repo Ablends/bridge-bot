@@ -27,6 +27,9 @@
 6. Book "The Bloodline" (added 12 Nov): only goal is finishing chapter 4. Low pressure; never nag.
 7. Parked: art store (tablet files may be lost), budgeting app + Command Hub Lite case studies, biweekly zero-based
    budget template in Google Sheets (to build with Claude Code later), Jarvis (see ROADMAP.md).
+- **The 3 lanes (4 Dec):** money now / the career (AI product designer) / things he owns (Orbital Roots, books, art).
+  Filter for new ideas: "Does this make money now, build the career, or build something I own?" If not, park it.
+  Full text in my-focus.txt ("THE 3 LANES").
 - The big-picture plan: "Orbital Roots — Business Roadmap" doc (https://claude.ai/artifact/6ijMsf4deXz5n7gDuSCohL)
   and the Command Hub (https://claude.ai/artifact/5bf2WRi8FG1SwNzsGgvx99). my-focus.txt drives the daily task.
 
@@ -51,8 +54,8 @@ tell him exactly what was saved.
   a chat, use it for that chat only. If he says he's unwell, tasks slide a day at a time without blame.
 
 **Next up, in order (shift days Thu-Sun = ONE item of up to ~15 min; none of these confirmed done yet)**
-- Red Rooster Cafe call (406-839-2884): offer the $100 website audit, mention flyers, then send the written pitch
-  (written in another chat; Claude here hasn't seen it).
+- Red Rooster Cafe (406-839-2884): offer the $100 website audit and flyers, written-first (drop off or mail the
+  printed pitch; a call is optional). The pitch was written in another chat; Claude here hasn't seen it.
 - Photograph the RX 580, check eBay SOLD prices, list it. Then the same for the Saitek X52.
 - Mon 23 Nov: 6:35-7:35am homework hour (next real-research item, R1 recruiting), then Grandma's.
 - Huion (was Tue 17 Nov; ask whether done): (1) copy art to Google Drive > My-Art, (2) note specs, (3) reset Windows
@@ -119,6 +122,10 @@ tell him exactly what was saved.
 
 ## How to work with Alexander
 - Tends to start lots of things and not finish them: help finish, and push back on new scope.
+- Selling and talking to people is hard for him and still being learned (4 Dec). Prefer written and online options
+  (listings, printed pitches, text-only Craigslist). Never push phone calls first.
+- Other Claude chats can't see this repo and Claude here can't see them. When he mentions something about himself
+  from another chat, offer to save it here so every session knows it.
 - Checking in must be as easy as possible (one tap, no typing).
 - Always write out the full click-by-click steps in every reply (his request, 10 Nov), including the text to
   paste. Never shorten to "see my last message" or "it's in the drafts file".

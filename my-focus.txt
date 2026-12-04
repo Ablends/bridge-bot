@@ -1,7 +1,20 @@
 What I'm working on right now.
 The bot reads this file every morning to pick my task. Update it whenever things change.
-Last updated: 12 Nov 2026
+Last updated: 4 Dec 2026
 Tip: you can also DM the bot "class: ..." and "step done" instead of editing this file.
+
+THE 3 LANES (added 4 Dec; the big picture every task should fit)
+The long-term goal: retire well, not broke. Every task belongs to one of three lanes:
+1. MONEY NOW: hardware sales, $100 website audits, flyers and posters. Keeps the lights on while he builds.
+2. THE CAREER: UX course -> Fernly as the portfolio piece -> a job as an AI product designer.
+3. THINGS HE OWNS: Orbital Roots, his book series, his art. What can pay him later without trading hours.
+THE FILTER for any new idea: "Does this make money now, build the career, or build something I own?"
+If none of those, park it.
+
+HOW HE SELLS (added 4 Dec)
+Selling and talking to people is hard for him and still being learned. Prefer written and online options:
+eBay listings, printed or written pitches (drop off or mail), Craigslist marked "text or email only, no calls".
+Never put a phone call first; offer the written way, and a call only as an optional extra.
 
 PRIORITY RIGHT NOW: MONEY (added 12 Nov; overrides everything below until he says otherwise)
 He needs extra income this month. He CAN'T add extra work shifts (school, kids, and Mondays are
