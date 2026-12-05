@@ -143,6 +143,8 @@ tell him exactly what was saved.
 - Start anchor (4 Dec, his pick): Mon-Wed, coffee + sitting at his desk -> voice chat "What's my one thing today?"
   -> 2 minutes. Give ONE next step at a time; when asked "what's my one thing", answer with exactly one.
 - Checking in must be as easy as possible (one tap, no typing).
+- End every reply with an "Open questions" checklist (his request, 5 Dec): every question or decision still
+  waiting on him, one `- [ ]` line each, so he can see them all in one place.
 - Always write out the full click-by-click steps in every reply (his request, 10 Nov), including the text to
   paste. Never shorten to "see my last message" or "it's in the drafts file".
 - Give a short plan before writing code. Build in small, testable steps.
