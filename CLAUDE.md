@@ -61,7 +61,8 @@ tell him exactly what was saved.
 
 **Next up, in order (shift days Thu-Sun = ONE item of up to ~15 min; updated 5 Dec)**
 - Server update for the 5 Dec bot fix (WAITING line in my-focus.txt).
-- Huion: check eBay SOLD prices; then (Tue/Wed) copy art to Drive > My-Art, note specs, reset, photograph, list.
+- Huion (SOLD-price check done 5 Dec): next, in a Tue/Wed block, copy art to Drive > My-Art, note specs, reset,
+  photograph, list.
 - UserTesting assessment.
 - Course 2: Rosa's journey map in Google Slides, him building with Claude coaching (compare with Claude's version
   "Fernly user journey map: Rosa" in Drive afterward), then persona slides, user stories, Module 4 Challenge.
@@ -106,7 +107,7 @@ tell him exactly what was saved.
 - ASUS ROG Strix RX 580 8GB (ROG-STRIX-RX580-O8G-GAMING); Saitek X52 stick + throttle (PS28), complete;
   ASUS M5A97 LE R2.0 motherboard (AM3+, no CPU) + Corsair Vengeance DDR3 8GB (2x4GB 1600MHz, CMZ8GX3M2A1600C9B) as a
   bundle; Sapphire HD 7950 3GB (SKU 11196-16); Cooler Master MasterLiquid Lite 240 (new, boxed).
-- WD Blue 640GB (WD6400AAKS): Claude advised not selling. Not decided.
+- WD Blue 640GB (WD6400AAKS): KEEPING it as a spare backup drive (his call, 5 Dec). Not for sale.
 - Listings say "working when last used", never "tested". Drafts in drafts/hardware-listings.md (no prices); still
   write them out in full when he asks. Check eBay SOLD prices first; keep amounts out of this repo.
 
@@ -117,7 +118,6 @@ tell him exactly what was saved.
 
 **Open questions**
 - Survey only, or survey plus three 15-minute calls? Claude recommended both; not decided.
-- Sell or keep the WD hard drive? (5 Dec: he'd like to sell but finds it intimidating; low value. Don't push.)
 
 **Waiting on**
 - Survey responses (unlocks the survey response watcher, ROADMAP.md #1).
@@ -174,6 +174,8 @@ and visual side more than interviewing.
 ## About this repo
 - `bot.py` (Slack + schedule), `brain.py` (Claude calls), `storage.py` (SQLite `bridge.db`).
 - Updates reach the server when Alexander runs `bash deploy/update.sh` over SSH (README has the steps).
+- Standing OK (his call, 5 Dec): Claude may push notes updates (CLAUDE.md, my-focus.txt, drafts/) straight to `main`,
+  since the server reads my-focus.txt from main. Bot code changes still need his OK before going to main.
 - Whenever you save a bot update, add a WAITING line under "SERVER UPDATE WAITING" in my-focus.txt so the bot
   puts it on his list; remove the line when he says the update is run (his rule, 19 Nov).
 - The server also runs `git pull` daily at 6:45am Denver time, but that does NOT restart the bot.
