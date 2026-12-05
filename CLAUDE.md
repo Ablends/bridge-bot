@@ -130,6 +130,8 @@ tell him exactly what was saved.
   (listings, printed pitches, text-only Craigslist). Never push phone calls first.
 - Other Claude chats can't see this repo and Claude here can't see them. When he mentions something about himself
   from another chat, offer to save it here so every session knows it.
+- Start anchor (4 Dec, his pick): Mon-Wed, coffee + sitting at his desk -> voice chat "What's my one thing today?"
+  -> 2 minutes. Give ONE next step at a time; when asked "what's my one thing", answer with exactly one.
 - Checking in must be as easy as possible (one tap, no typing).
 - Always write out the full click-by-click steps in every reply (his request, 10 Nov), including the text to
   paste. Never shorten to "see my last message" or "it's in the drafts file".
