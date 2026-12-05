@@ -51,10 +51,11 @@ SELLING OLD HARDWARE (eBay and Craigslist only; never Facebook)
 Items, biggest first: Huion Kamvas Studio 22 pen computer; ASUS ROG Strix RX 580 8GB graphics card; Saitek X52
 flight stick + throttle; ASUS M5A97 LE R2.0 motherboard + Corsair 8GB DDR3 memory (sell as a bundle);
 Sapphire HD 7950 graphics card; Cooler Master MasterLiquid Lite 240 cooler (new, never used).
-- Next: check the Huion's SOLD prices on eBay (~15 min, fine on a shift day).
+- DONE 5 Dec: the Huion's SOLD-price check. Nothing else on it is done yet.
 - The Huion's art must be copied to Google Drive > My-Art BEFORE it's reset with "Remove everything".
   Order, never skip ahead: (1) copy the art, (2) write down the specs, (3) reset, (4) photograph and list
   (eBay boxed and insured, plus Craigslist). Steps 1-4 belong in a Tue/Wed block.
+- WD Blue 640GB hard drive: NOT decided (selling it feels intimidating). Never give tasks for it unless he asks.
 - Then one listing per shift day (~15 min each): RX 580, X52, motherboard + memory bundle, HD 7950, cooler.
   Listings say "working when last used", never "tested". Check eBay SOLD prices first.
 - When something sells: packing and posting it is that day's task.
@@ -145,7 +146,7 @@ PARKED (do not suggest tasks for these)
 - Command Hub Lite case study. Waits until Fernly ships.
 - Biweekly zero-based budget template (Google Sheets). Parked 12 Nov: to be built with Claude Code later.
 - Global News Feed (3D news globe app, private repo Global-News-Feed). Parked 5 Dec: a long-term personal
-  project, not launched. No tasks until he says the design phase starts.
+  project, not launched. Fernly finishes FIRST (his call, 5 Dec); no tasks for this app until then.
 
 DONE
 - Orbital Bot is built and running. Don't suggest bot work, except a SERVER UPDATE WAITING item (above).

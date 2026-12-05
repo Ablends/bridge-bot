@@ -29,7 +29,7 @@
 7. Parked: art store (tablet files may be lost), budgeting app + Command Hub Lite case studies, biweekly zero-based
    budget template in Google Sheets (to build with Claude Code later), Jarvis (see ROADMAP.md), Global News Feed
    (3D news globe; private repo Ablends/Global-News-Feed, code on branch world-brief-globe-v1; long-term personal
-   project, design phase only when he says).
+   project; Fernly finishes FIRST (his call, 5 Dec), then the app's design phase).
 - Career plan (Dec 4): product designer for AI and automation tools within the year; certificate first, then two
   case studies on a live portfolio site, then apply. Live doc: https://claude.ai/artifact/KoaSrGeFFP7od5LzTSNkaY.
   Dec 4 Duet handover (decisions + plans): https://claude.ai/artifact/HXJvzyNhnT56RzCBGn5XZv
@@ -111,14 +111,13 @@ tell him exactly what was saved.
   write them out in full when he asks. Check eBay SOLD prices first; keep amounts out of this repo.
 
 **Unknown (ask him once, don't nag)**
-- Whether any Huion steps are done beyond the sold-price check.
 - Whether the LinkedIn bot post, TikTok, Instagram Story and Discord survey posts went out.
 - Whether the bot's morning lists have looked right since the 14 Nov fix.
 - How many survey responses are in. Whether he DM'd the bot `step done` for template Step 1.
 
 **Open questions**
 - Survey only, or survey plus three 15-minute calls? Claude recommended both; not decided.
-- Sell or keep the WD hard drive?
+- Sell or keep the WD hard drive? (5 Dec: he'd like to sell but finds it intimidating; low value. Don't push.)
 
 **Waiting on**
 - Survey responses (unlocks the survey response watcher, ROADMAP.md #1).
