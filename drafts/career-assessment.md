@@ -22,8 +22,22 @@ away from UX. Round 3 challenges are chosen by the assessor, not by him (his cat
 - When a guess is wrong, works out why and adjusts.
 - In groups: "supportive leading", comes up with the plan of action or suggests changes that help the group.
 
-## Round 3: ability sampler
-(not yet)
+## Round 3: ability sampler (done 5 Dec; challenges chosen by the assessor)
+1. Logic (pets): Anna dog, Ben fish, Claire cat. Read "doesn't have the dog" as not having it with her, which the
+   wording allowed.
+2. Numbers (shirt discount): $10, answered quickly, correct.
+3. Visual and spatial (folded paper): four holes, in the flat areas between the creases, correct.
+4. Reading people (quiet coworker): watch for a while, then check in if she still seemed upset.
+5. Hands-on and mechanical (slipping bike chain): check tension and loose gears, most likely the back one.
+6. Organising and planning (five errands): asked about distances first. Order: library, dry cleaner, post office at
+   11 (its closing time), then pharmacy and ice cream.
+7. Creative ideas (shoebox uses): five or six, including a creature's house; said there were more.
+8. Explaining with words (Wi-Fi): asked who the listener was, then compared it to light moving like a wave.
+9. Urban planning (traffic jam): asked about the layout first, then suggested removing parking, zigzag parking and
+   a roundabout.
+10. Teaching (shoelace): clear steps, one at a time.
+11. Attention to detail (codes): spotted the difference; misspoke once and corrected himself.
+12. Science and experiment design (plants): swap the plants and watch over time.
 
 ## O*NET Interest Profiler
 (not yet)
