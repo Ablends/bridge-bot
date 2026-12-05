@@ -1,154 +1,86 @@
 What I'm working on right now.
 The bot reads this file every morning to pick my task. Update it whenever things change.
-Last updated: 12 Nov 2026
+Last updated: 5 Dec 2026
 Tip: you can also DM the bot "class: ..." and "step done" instead of editing this file.
 
-PRIORITY RIGHT NOW: MONEY (added 12 Nov; overrides everything below until he says otherwise)
-He needs extra income this month. He CAN'T add extra work shifts (school, kids, and Mondays are
-for his grandma), so never suggest more shifts.
+PRIORITY RIGHT NOW: MONEY + FINISHING COURSE 2 (updated 5 Dec from his Dec 4 plan; overrides older notes)
+He needs extra income. He CAN'T add extra work shifts (school, kids, Mondays are for his grandma), so
+never suggest more shifts.
 
-THIS WEEK, ONLY THREE THINGS MATTER (give these as the daily task, in this order, until done):
-1. DONE 12 Nov: photograph the model stickers on his old hardware (flight sim controllers,
-   graphics card, RAM) so it can be priced and listed on eBay and Craigslist. No Facebook.
-2. NOT DONE Fri 13 Nov (he got sick at lunch; no blame). CARRIED OVER to Sat 14 Nov, work break around 2pm:
-   phone Red Rooster Cafe (406-839-2884) to offer a $100 website audit and mention he also does flyers.
-   Then send the written pitch. If he's still sick on Sat, it moves to the next day he's well; rest comes first.
-3. Fri 13 Nov, after the cafe call if there's time, otherwise first thing Sat: check his bills for payment
-   extensions. This is the one that helps with the nearest deadlines, because nothing sold online pays out
-   within a few days. It may share a day with another item; it's a phone call or a website check.
-Nothing else is a task this week except the Monday homework hour and any Fernly interview.
+SIDE INCOME RULE (5 Dec): ONLINE ONLY, no camera, not much talking. Never suggest phone calls to
+businesses, in-person visits, or anything on camera. The Red Rooster call and the cafe visits (Hog Wild,
+Cajun Phatty's) are DROPPED for good: never suggest them again.
+Side-income options, in this order until he picks his first bet:
+- UserTesting: he has signed up; the assessment isn't done yet. Next step = do the assessment (~15-30 min).
+- Selling old hardware on eBay and Craigslist (never Facebook): the Huion sold-price check is still on.
+  See SELLING OLD HARDWARE.
+- Written cafe website audits and flyers: already pitched in writing. Only follow up in writing.
+- AI workflow setups for small businesses: suggested 1 Dec, NOT decided. Don't give tasks for it until he decides.
+- Selling the portfolio template: later, once it's finished.
 
-LEFTOVERS FROM THURSDAY 5 NOV (he was tired; server update IS done)
-Give these as the daily task, one per day, BEFORE the Course 2 plan, until done:
-- DONE 6 Nov: Survey form edits (~5 min): add the optional last question "Open to a quick
-  15-minute follow-up chat? If so, leave your email or phone number." (short answer, not
-  required) AND change the description to "Your answers are anonymous unless you choose to
-  leave contact details." Form: HOUSEPLANT CARE SURVEY in Google Drive.
-- DONE 7 Nov: Post the Fernly survey recruiting post on LinkedIn with the form link
-  (Send → link tab → Copy). ~5 min.
-- Tue 10 Nov: also post the Orbital Bot LinkedIn post (text in drafts/linkedin-bot-post.md,
-  attach the Slack screen recording). ~5 min, on top of that day's Course 2 work.
-The Course 2 plan below simply slides back by the days these take. Never skip ahead.
+WEEKLY RHYTHM (updated 5 Dec)
+- Tuesday and Wednesday carry most of the work: plan on about 4 hours a week in those blocks.
+- Thu-Sun (shift days): ONE item of up to ~15 min. Never more than one, never longer.
+- MONDAY: schoolwork when he arrives (one class item, about an hour at most), then helping Grandma 11-4:30.
+  No gig work on Mondays.
+- He works best in 15-minute bursts. Before any design task, remind him to sketch his own rough take for
+  2 minutes first.
+- His work shifts may change soon; he'll say when. Until then, Thu-Sun are shift days.
 
-WEEKLY RHYTHM (Option C, chosen 7 Nov; changed 12 Nov; overrides older rules below)
-- Tue/Wed main blocks now go to LOCAL BUSINESS AUDITS and FLYER/POSTER GIGS (changed 12 Nov; was the
-  portfolio template, which is paused). See LOCAL BUSINESS GIGS below for what to give.
-- Thu-Sun (shift days): ONE item of up to ~15 min (raised from 5 min on 12 Nov, Alexander's call).
-  Never more than one, never longer.
-- MONDAY = Grandma day (away ~8:20am-5:40pm), BUT 6:35-7:35am is a 1-hour homework block:
-  give ONE class item that fits in about an hour (unchanged 12 Nov). While Course 2 is paused, that is
-  the next REAL RESEARCH item (R1-R7 below). No gig work on Mondays.
-  Real work blocks are TUESDAY 9:15-11am and WEDNESDAY 9:30-11:15am (audits and flyer gigs),
-  plus Tue 1-3pm and Wed 12-1:30pm for a gig or a Fernly interview. Fernly interviews stay as they are:
-  if someone agrees to a chat, the interview gets the afternoon block.
-- Nov 30 goal (Oct 14 decision in #helm): the portfolio shell and case-study template in Figma ONLY
-  (template through Step 4). Paused along with the template since 12 Nov. Fernly has NO target date.
-
-LOCAL BUSINESS GIGS (12 Nov; replaces the 8 Nov "text 3 people" friends-rate plan)
-- The offer: a $100 website audit for a local business, plus flyers and posters.
-- Sat 14 Nov ~2pm (work break; carried over from Fri, he was sick): phone Red Rooster Cafe (406-839-2884)
-  with the audit offer, mention flyers, then send the written pitch.
-- Tue 17 Nov: make 2-3 sample flyers in Canva (save them in a Canva folder called "Samples"). Do this
-  while the Huion reset runs (see SELLING OLD HARDWARE); selling comes first that morning.
-- Wed 18 Nov: visit Hog Wild Cafe and Cajun Phatty's in person with the audit + flyer offer.
-- Set up a free Behance profile as a temporary portfolio for the samples (until the Framer site is live).
-  Do this after the samples exist, in a Tue/Wed block.
-- If a business says yes, that job becomes the Tue/Wed task (one job at a time) until it's delivered.
-- Selling old hardware: eBay and Craigslist only. No Facebook. Plan is in SELLING OLD HARDWARE below.
-
-SELLING OLD HARDWARE (added 12 Nov; money first, so this goes AHEAD of the sample flyers)
+SELLING OLD HARDWARE (eBay and Craigslist only; never Facebook)
 Items, biggest first: Huion Kamvas Studio 22 pen computer; ASUS ROG Strix RX 580 8GB graphics card; Saitek X52
 flight stick + throttle; ASUS M5A97 LE R2.0 motherboard + Corsair 8GB DDR3 memory (sell as a bundle);
 Sapphire HD 7950 graphics card; Cooler Master MasterLiquid Lite 240 cooler (new, never used).
-Listing titles and descriptions were drafted with Claude on 12 Nov (ask Claude for them again if needed).
-- Sat 14 Nov: TWO items today, name BOTH in the morning message: the Red Rooster call on his break (~5 min,
-  above), and in the evening (~15 min): photograph the RX 580 (front, back, ports, any marks), check its
-  SOLD prices on eBay, and list it.
-- Sun 15 Nov (shift-day item, ~15 min): the same for the X52 flight stick + throttle. Also look up SOLD prices
-  for the Huion if there's a minute left.
-- Tue 17 Nov, 9:15-11am: the Huion. In this order, never skip ahead: (1) copy his art off it to
-  Google Drive > My-Art, (2) write down the specs, (3) reset Windows with "Remove everything".
-  The reset runs by itself for up to an hour: make the 2-3 sample flyers in Canva WHILE it runs.
-- Tue 17 Nov, 1-3pm: photograph and list the Huion (eBay, boxed and insured, plus Craigslist). Photograph
-  the smaller items too, so they can be listed on shift days.
-- After that, one listing per shift day (~15 min each, photos already taken on a Tue/Wed): motherboard + memory
-  bundle, HD 7950, cooler.
+- Next: check the Huion's SOLD prices on eBay (~15 min, fine on a shift day).
+- The Huion's art must be copied to Google Drive > My-Art BEFORE it's reset with "Remove everything".
+  Order, never skip ahead: (1) copy the art, (2) write down the specs, (3) reset, (4) photograph and list
+  (eBay boxed and insured, plus Craigslist). Steps 1-4 belong in a Tue/Wed block.
+- Then one listing per shift day (~15 min each): RX 580, X52, motherboard + memory bundle, HD 7950, cooler.
+  Listings say "working when last used", never "tested". Check eBay SOLD prices first.
 - When something sells: packing and posting it is that day's task.
-
-SURVEY RECRUITING PUSH (moved up 9 Nov: interviews need volunteers first)
-- Tue 10 Nov, 1-3pm block: post the survey in 3 more places (~45 min total):
-  1) TikTok photo carousel (drafts/tiktok-survey-post.md)
-  2) Instagram Story with a link sticker (new graphic)
-  3) Text/DM 5 friends or family who have plants, asking them to take it and share it
-- Optional later: r/SampleSize on Reddit (allows surveys), local plant Facebook groups (ask the admin first).
-- Each time a response with contact details arrives: DM the bot "got a survey response".
 
 SERVER UPDATE WAITING (rule added 19 Nov; Alexander's call)
 When a line below says WAITING, give it as a ~5 min item on the next day's list (any day, shift days too;
 on a shift day it IS the one item unless something more urgent is already planned). The steps: Google Cloud
 > Compute Engine > VM instances > SSH on bridge-bot > type: cd ~/bridge-bot && bash deploy/update.sh
 Claude adds the WAITING line whenever it saves a bot update, and removes it once he says it's run.
-- Nothing waiting (Fernly date fix run on the server, Nov 2026).
+- WAITING (5 Dec): bot fix: 🗑️ on every task, dropped tasks never come back, dropping a task clears a weekly
+  goal about it, and a one-time cleanup removes the cafe-call tasks.
 
 RULES FOR PICKING MY TASK
 - Finish things before starting new ones. Never suggest starting something marked PARKED.
 - Shift days (Thu-Sun): one task of up to ~15 min only.
-- Order of priority (changed 12 Nov): 1) money: this week's three things, then audits and flyer gigs,
-  2) Course 2 / real research (Monday hour and interviews), 3) Fernly case study.
-  The portfolio template is PAUSED and is not on this list.
+- Order of priority (5 Dec): 1) money (SIDE INCOME RULE and hardware above), 2) finishing Course 2,
+  3) the rest of the certificate. The portfolio template is PAUSED and is not on this list.
+- Hand him waiting tasks one at a time, never a pile.
 
-1. COURSEWORK (top priority)
-- Coursera: Google UX Design Certificate.
-- Now: finishing Course 2, Module 4 (the portfolio project). About 4 hours left in total.
-- Next: Course 3, but ONLY after Course 2 is finished.
+1. COURSEWORK (top priority after money)
+- Coursera: Google UX Design Certificate (8 courses). He's at the end of Course 2.
+- Plan: finish Course 2, then courses 3 to 8 in order. Never start the next course early.
+- HE BUILDS, CLAUDE COACHES (his rule, Dec 4): he makes his own course deliverables (personas, journey
+  maps, slides). Research summaries and audits can come from Claude.
 
-COURSE 2 FINISH PLAN (follow this EXACTLY while it lasts; it overrides the priority order)
-Give the item planned for today, using its exact name. If an earlier item has no
-check-in yet (no "done" / ✅), give the EARLIEST unfinished item instead. Never skip ahead.
-The activities are ungraded practice: "good enough" is done. Remind him to start from his
-Fernly practice versions instead of starting from scratch.
-SHIFT-DAY RULE: on Thu-Sun, readings are READ ONLY. If a guide asks him to do project work,
-he notes it down and it moves to the next Mon-Wed session. Never assign the "doing" on a shift day.
-- Thu 5 Nov:  Read "Portfolio project guide for empathizing with users" (10 min, half is fine)
-              NOT DONE YET: the 5 Nov ✅ check-in was only a demo for a video. Give this
-              item again on Fri 6 Nov (the second half is left), before the personas exemplars.
-- Fri 6 Nov:  Read "Exemplars: Create personas for your portfolio project" (10 min)
-- Sat 7 Nov:  Read "Portfolio project guide for defining user needs" (10 min)
-- Sun 8 Nov:  Read "Exemplars: Create a user journey map for your portfolio project" (10 min)
-PAUSED HERE (Alexander, 10 Nov): the rest of Course 2 waits for REAL research. The class checklist
-says personas, user stories and journey maps must be based on real interviews, and his current ones are
-practice versions. Do NOT assign the value proposition or anything after it until the list below is done.
-
-REAL RESEARCH FIRST (in this order; no dates, it moves as fast as people reply; never skip ahead)
- R1. Recruit: ask plant owners for a 15-minute chat by phone or video (not in person) and share the survey.
-     Start with the 5 friends/family texts. Goal: 3 to 5 people say yes.
- R2. Do the chats (Tue 1-3pm / Wed 12-1:30pm blocks), using his interview script. One per block is fine.
- R3. One empathy map per chat (and per detailed survey response).
- R4. Group the people into user groups.
- R5. One persona per group, each with a one-sentence user story (redo the practice ones from real data).
- R6. One journey map per persona.
- R7. Bias check: reread stories, personas and maps; everything must trace back to a real answer.
-Shift days (Thu-Sun): ONE item of up to ~15 min only, e.g. "text one more person to ask for a 15-minute chat"
-or "read one survey response and note 3 things". Never a chat or a map on a shift day.
-OPEN QUESTION (not decided yet): Alexander is weighing whether a better survey could replace the chats.
-Until he decides, keep recruiting for both.
-
-THEN RESUME COURSE 2 (same order as before, dates to be set when R7 is done)
-- Self-reflection: Create a value proposition (30 min)
-- Read "Portfolio project guide for ideating design solutions" (10 min)
-- Activity: Create a competitive audit (1 hour, start from the Fernly desk audit)
-- Read "Reflect and connect with your peers" (10 min)
-- Skim "Course 2 Glossary" (5 min)
-- Watch "Congratulations on completing Course 2" (1 min video)
-- Read "Start the next course" (15 min, half is fine). Course 2 DONE
+COURSE 2 FINISH PLAN (5 Dec; replaces the 10 Nov "real research first" pause)
+Done: personas, Rosa's problem statement, competitive audit. Fernly's case study uses six simulated
+interviews, labelled Simulated.
+Left, in this order (give the earliest unfinished item; never skip ahead):
+ C1. Rosa's journey map, built by him in Google Slides with Claude coaching (Tue/Wed block; on a shift day,
+     a 15-minute piece of it at most). Claude's own version is in Drive ("Fernly user journey map: Rosa")
+     to compare against AFTERWARD, not before.
+ C2. Persona slides in Google Slides, same way.
+ C3. User stories.
+ C4. Module 4 Challenge.
+ C5. Course 2 wrap-up: "Reflect and connect with your peers" (10 min), skim "Course 2 Glossary" (5 min),
+     "Congratulations on completing Course 2" (1 min), "Start the next course" (15 min). Course 2 DONE.
+Then Course 3, at about 4 hours a week. Fernly carries through courses 3 to 5 at "just enough".
 
 2. PORTFOLIO CASE STUDY: FERNLY
 - Houseplant diagnosis app + responsive site. Most of it gets filled in by the coursework.
-- Done: research plan, screener, interview script, desk-level competitive audit, practice
-  empathy maps, personas, user stories, journey maps and problem statements.
+- Done: research plan, screener, interview script, competitive audit (Dec 2026), personas, Rosa's problem
+  statement. Built on six simulated interviews, always labelled Simulated (never presented as real).
 - Fernly moves at the CLASS'S pace. Never suggest Fernly work the class hasn't reached yet.
   Class tasks are simply "the next lesson / module step".
-- NO TARGET DATE (Oct 14 decision). Fernly is filled in at class pace; no interviews done yet. Never give
+- NO TARGET DATE (Oct 14 decision, repeated Dec 4). Fernly is filled in at class pace. Never give
   Fernly a date or deadline (in tasks, goals or recaps) until Alexander sets one himself.
 
 3. PRODUCT: FIGMA PORTFOLIO TEMPLATE: PAUSED for a few weeks (12 Nov). Don't suggest template tasks.
@@ -192,6 +124,8 @@ PARKED (do not suggest tasks for these)
 - Budgeting app case study (idea: YNAB fund-reconciliation pain point). Waits until Fernly ships.
 - Command Hub Lite case study. Waits until Fernly ships.
 - Biweekly zero-based budget template (Google Sheets). Parked 12 Nov: to be built with Claude Code later.
+- Global News Feed (3D news globe app, private repo Global-News-Feed). Parked 5 Dec: a long-term personal
+  project, not launched. No tasks until he says the design phase starts.
 
 DONE
 - Orbital Bot is built and running. Don't suggest bot work, except a SERVER UPDATE WAITING item (above).

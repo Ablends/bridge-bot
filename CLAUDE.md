@@ -7,26 +7,32 @@
 - Works long shifts Thu–Sun (one task of up to ~15 minutes those days; raised from 5 on 12 Nov, his call:
   the 5-minute limit came from Claude, not from him). Mon–Wed are the main work days.
 
-## Current priorities (in order, updated 12 Nov 2026)
+## Current priorities (in order, updated 5 Dec 2026 from his Dec 4 Duet handover)
 1. Keep this bot running (it's live on a Google Cloud e2-micro server, see README).
-2. **Money this month (12 Nov, his top priority).** He needs extra income and can't add work shifts (school, kids,
-   Mondays are for his grandma), so never suggest more shifts. Side income now comes from local business work:
-   a $100 website audit offer plus flyers and posters. Old hardware gets sold on eBay and Craigslist. He is not on
-   Facebook: never suggest it. Dates and details are in my-focus.txt ("LOCAL BUSINESS GIGS").
-3. Weekly rhythm: Mon 6:35-7:35am class homework hour (then Grandma's all day); Tue/Wed mornings = audits and
-   flyer gigs (changed 12 Nov; was the template); Tue 1-3pm / Wed 12-1:30pm = a gig or a Fernly interview;
-   Thu-Sun shifts = ONE item of up to ~15 min, never more.
-4. Coursera Course 2: PAUSED at the value proposition (10 Nov) until real research is done (recruit, 15-min chats,
-   empathy maps, personas, journey maps; see my-focus.txt). Then Course 3. Fernly moves at the class's pace
-   and has NO target date (Oct 14 decision; Nov 30 is only for the portfolio shell and case-study template in
-   Figma). Don't add a Fernly date until he sets one himself.
+2. **Money (his top priority).** He needs extra income and can't add work shifts (school, kids, Mondays are for
+   his grandma), so never suggest more shifts. **Side income is ONLINE ONLY: no camera, not much talking** (Dec 4).
+   No phone calls to businesses, no in-person visits: the Red Rooster call and cafe visits are dropped for good.
+   Options: UserTesting (signed up, assessment not done), selling old hardware (eBay/Craigslist, never Facebook),
+   written follow-ups on the cafe audit pitches, AI workflow setups (not decided). Details: my-focus.txt.
+3. Weekly rhythm: Mon = schoolwork when he arrives, then Grandma 11-4:30; Tue/Wed carry most of the work (about
+   4 hours a week); Thu-Sun shifts = ONE item of up to ~15 min, never more. He works best in 15-minute bursts and
+   sketches his own rough take for 2 minutes before asking Claude.
+4. Coursera Course 2 (end of course 2 of 8): personas, Rosa's problem statement and the competitive audit are
+   done; left: Rosa's journey map, persona slides, user stories, Module 4 Challenge. He builds these himself in
+   Google Slides with Claude coaching. Fernly uses six simulated interviews, labelled Simulated. Then Course 3.
+   Fernly has NO target date: never mention a Fernly date or deadline.
 5. Figma portfolio template: PAUSED for a few weeks (12 Nov). Step 1 is done (fresh file, six pages); Step 2 is next
    when he says it resumes. Don't suggest template work. YouTube Shorts recording is paused with it (when it resumes:
    record every template session in OBS, Figma window only; edit and post only after the template is done).
    Broken-buttons practice file is still saved for Step 3.
 6. Book "The Bloodline" (added 12 Nov): only goal is finishing chapter 4. Low pressure; never nag.
 7. Parked: art store (tablet files may be lost), budgeting app + Command Hub Lite case studies, biweekly zero-based
-   budget template in Google Sheets (to build with Claude Code later), Jarvis (see ROADMAP.md).
+   budget template in Google Sheets (to build with Claude Code later), Jarvis (see ROADMAP.md), Global News Feed
+   (3D news globe; private repo Ablends/Global-News-Feed, code on branch world-brief-globe-v1; long-term personal
+   project, design phase only when he says).
+- Career plan (Dec 4): product designer for AI and automation tools within the year; certificate first, then two
+  case studies on a live portfolio site, then apply. Live doc: https://claude.ai/artifact/KoaSrGeFFP7od5LzTSNkaY.
+  Dec 4 Duet handover (decisions + plans): https://claude.ai/artifact/HXJvzyNhnT56RzCBGn5XZv
 - The big-picture plan: "Orbital Roots — Business Roadmap" doc (https://claude.ai/artifact/6ijMsf4deXz5n7gDuSCohL)
   and the Command Hub (https://claude.ai/artifact/5bf2WRi8FG1SwNzsGgvx99). my-focus.txt drives the daily task.
 
@@ -50,17 +56,21 @@ tell him exactly what was saved.
 - Private things (job situation, health, money) are NOT in this repo. If he pastes private context at the start of
   a chat, use it for that chat only. If he says he's unwell, tasks slide a day at a time without blame.
 
-**Next up, in order (shift days Thu-Sun = ONE item of up to ~15 min; none of these confirmed done yet)**
-- Red Rooster Cafe call (406-839-2884): offer the $100 website audit, mention flyers, then send the written pitch
-  (written in another chat; Claude here hasn't seen it).
-- Photograph the RX 580, check eBay SOLD prices, list it. Then the same for the Saitek X52.
-- Mon 23 Nov: 6:35-7:35am homework hour (next real-research item, R1 recruiting), then Grandma's.
-- Huion (was Tue 17 Nov; ask whether done): (1) copy art to Google Drive > My-Art, (2) note specs, (3) reset Windows
-  with "Remove everything"; 2-3 sample flyers in Canva (folder "Samples") while it resets. Then photograph and list
-  it (eBay boxed and insured, plus Craigslist) and photograph the smaller items.
-- In-person visits to Hog Wild Cafe and Cajun Phatty's (was Wed 18 Nov; ask whether done).
-- After that: one listing per shift day (motherboard + memory bundle, HD 7950, cooler). Behance profile once
-  samples exist.
+**Next up, in order (shift days Thu-Sun = ONE item of up to ~15 min; updated 5 Dec)**
+- Server update for the 5 Dec bot fix (WAITING line in my-focus.txt).
+- Huion: check eBay SOLD prices; then (Tue/Wed) copy art to Drive > My-Art, note specs, reset, photograph, list.
+- UserTesting assessment.
+- Course 2: Rosa's journey map in Google Slides, him building with Claude coaching (compare with Claude's version
+  "Fernly user journey map: Rosa" in Drive afterward), then persona slides, user stories, Module 4 Challenge.
+- Then one hardware listing per shift day (RX 580, X52, motherboard + memory bundle, HD 7950, cooler).
+
+**Done 5 Dec (this session)**
+- Orbital Bot fix: 🗑️ on every task; dropped tasks are remembered and never suggested again (even reworded);
+  dropping a task clears a weekly goal that names it; one-time cleanup drops the cafe-call tasks and clears a
+  goal about them. Tested on a throwaway database. Not yet on the server (WAITING).
+- my-focus.txt and this file updated from his Dec 4 Duet handover (online-only income, Course 2 left list).
+- Global News Feed: globe page + refresh script + schedule built and saved (not launched); World Brief scheduled
+  task got his source-check rules.
 
 **Done 15-21 Nov**
 - Instagram: Orbital Bot post PUBLISHED (16 Nov), with a two-tone icon made in his Canva (navy gear, white robot;
@@ -94,7 +104,7 @@ tell him exactly what was saved.
   write them out in full when he asks. Check eBay SOLD prices first; keep amounts out of this repo.
 
 **Unknown (ask him once, don't nag)**
-- Whether the Huion work and the two cafe visits happened.
+- Whether any Huion steps are done beyond the sold-price check.
 - Whether the LinkedIn bot post, TikTok, Instagram Story and Discord survey posts went out.
 - Whether the bot's morning lists have looked right since the 14 Nov fix.
 - How many survey responses are in. Whether he DM'd the bot `step done` for template Step 1.
@@ -129,6 +139,9 @@ tell him exactly what was saved.
 
 ## AI vs. Alexander's own work (his rule, 7 Nov 2026)
 **AI drafts and coaches. Alexander decides, researches and designs.**
+Update (his call, Dec 4): research summaries, simulations and audits can go to Claude, since it does them faster. He
+still builds his own course deliverables (personas, journey maps, slides) with Claude coaching. He leans toward the UI
+and visual side more than interviewing.
 
 | Let AI do it | Alexander does it himself |
 |---|---|

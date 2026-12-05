@@ -49,7 +49,7 @@ class TaskList(BaseModel):
 
 
 def suggest_daily_tasks(is_shift_day, weekday_name, focus, recent, weekly_goal=None,
-                        max_tasks=1, carried_over=()):
+                        max_tasks=1, carried_over=(), dropped=()):
     """Ask Claude for today's task list: up to `max_tasks` NEW tasks. Returns a list (or None)."""
     if is_shift_day:
         size = (
@@ -70,6 +70,7 @@ def suggest_daily_tasks(is_shift_day, weekday_name, focus, recent, weekly_goal=N
 
     recent_text = "\n".join(f"- {r['day']}: {r['task']} ({r['status']})" for r in recent) or "- none yet"
     carried_text = "\n".join(f"- {t}" for t in carried_over) or "- none"
+    dropped_text = "\n".join(f"- {t}" for t in dropped) or "- none"
     how_many = "exactly ONE task" if max_tasks == 1 else f"between 1 and {max_tasks} tasks"
 
     instructions = f"""Write Alexander's task list for today ({weekday_name}): {how_many}.
@@ -90,6 +91,10 @@ They are sent to him separately, so NEVER repeat one of these, even if the plan 
 today. Give the NEXT thing in the plan instead:
 {carried_text}
 
+DROPPED FOR GOOD: Alexander tapped 🗑️ on these. Never suggest them again, reworded or split up,
+even if the plan or the weekly goal still mentions them:
+{dropped_text}
+
 Recent tasks, newest first ("done" = finished, "dropped" = he decided against it; don't repeat either):
 {recent_text}
 
@@ -103,9 +108,10 @@ No greeting, no numbering, no extra commentary."""
     return tasks[:max_tasks] or None
 
 
-def suggest_daily_task(is_shift_day, weekday_name, focus, recent, weekly_goal=None):
+def suggest_daily_task(is_shift_day, weekday_name, focus, recent, weekly_goal=None, dropped=()):
     """One optional bonus task (used by "what's next" when today's list is finished)."""
-    tasks = suggest_daily_tasks(is_shift_day, weekday_name, focus, recent, weekly_goal, max_tasks=1)
+    tasks = suggest_daily_tasks(is_shift_day, weekday_name, focus, recent, weekly_goal, max_tasks=1,
+                                dropped=dropped)
     return tasks[0] if tasks else None
 
 

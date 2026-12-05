@@ -256,6 +256,45 @@ def same_task(a, b):
     return SequenceMatcher(None, a, b).ratio() >= 0.75
 
 
+STOP_WORDS = set("""about after again also before call check email find from have into just make
+minutes mins hour hours next over send text that them then this today tomorrow what when with your
+their there these those task tasks done step""".split())
+
+
+def key_words(text, min_length=4):
+    """The words in a task that carry its meaning (names, places, things), without filler words."""
+    words = re.sub(r"[^a-z0-9 ]", "", (text or "").lower()).split()
+    return {w for w in words if len(w) >= min_length and w not in STOP_WORDS}
+
+
+def is_dropped_task(task, dropped):
+    """True if `task` is the same job as one Alexander dropped (even if Claude reworded it)."""
+    for old in dropped:
+        if same_task(task, old):
+            return True
+        a, b = key_words(task), key_words(old)
+        shared = a & b
+        if len(shared) >= 3 and len(shared) >= 0.6 * min(len(a), len(b)):
+            return True
+    return False
+
+
+def names_in(text):
+    """Capitalized words that aren't the first word of a sentence: usually names (Huion, Rooster, eBay)."""
+    names = set()
+    for sentence in re.split(r"[.!?:;]\s+", text or ""):
+        for word in re.findall(r"[A-Za-z][\w'-]*", sentence)[1:]:
+            if any(c.isupper() for c in word):
+                names.add(re.sub(r"[^a-z0-9]", "", word.lower()))
+    return names
+
+
+def goal_names_task(goal, task):
+    """True if this week's goal is about the task: they share two meaningful words, one of them a name."""
+    shared = key_words(goal) & key_words(task)
+    return len(shared) >= 2 and bool(shared & names_in(task))
+
+
 def send_morning_ping(force=False):
     """Build today's task list and DM it. Runs at 7am, or re-sends open tasks on 'ping me'."""
     day = storage.today()
@@ -275,16 +314,20 @@ def send_morning_ping(force=False):
 
     # 2. Today's new tasks, from the plan (up to the day's limit).
     carried_texts = [t["task"] for t in carried]
+    dropped = storage.dropped_tasks()  # 🗑️'d tasks never come back
     limit = MAX_NEW_TASKS.get(weekday, 1)
 
     def fresh_tasks(avoid):
         """Ask for today's new tasks, then throw out any that repeat a carried-over one."""
         suggested = brain.suggest_daily_tasks(
             is_shift_day, weekday, read_focus(), storage.recent_tasks(), storage.current_goal(),
-            max_tasks=limit, carried_over=avoid,
+            max_tasks=limit, carried_over=avoid, dropped=dropped,
         ) or []
         kept = []
         for task in suggested:
+            if is_dropped_task(task, dropped):
+                print(f"Morning list: skipped a suggestion that matches a dropped task: {task}")
+                continue
             if not any(same_task(task, other) for other in carried_texts + kept):
                 kept.append(task)
         return suggested, kept
@@ -326,11 +369,10 @@ def send_task_list(day, kind):
             text = (f"☀️ Morning! It's {weekday}, {size}:\n\n{task_text(task)}\n\n"
                     "Tap ✅ below when it's done, or ❌ for not today (it comes back tomorrow). "
                     "Want to log how long it took? Just type it, e.g. “did 30 min”.")
-        if carried:
-            text += "\n🗑️ drops it for good."
+        text += "\n🗑️ drops it for good."
         ts = dm_me(text)
         storage.save_task_message(task["id"], ts, kind)
-        add_buttons(ts, drop=bool(carried))
+        add_buttons(ts)
         return 1
 
     if kind == "evening":
@@ -343,20 +385,19 @@ def send_task_list(day, kind):
             header += f" ({len(carried)} carried over)"
         header += (".\nEach one is its own message below. Tap ✅ under it when it's done, "
                    "or ❌ for not today (it comes back tomorrow).")
-    if carried:
-        header += " 🗑️ drops a carried-over one for good."
+    header += " 🗑️ drops one for good."
     if kind == "morning" and len(carried) >= 3:
         header += "\n_That's a lot carried over. Drop anything that no longer matters._"
     dm_me(header)
     for number, task in enumerate(tasks, 1):
         ts = dm_me(task_text(task, number))
         storage.save_task_message(task["id"], ts, kind)
-        add_buttons(ts, drop=is_carried(task))
+        add_buttons(ts)
     return len(tasks)
 
 
-def add_buttons(message_ts, drop=False):
-    """Add ✅ and ❌ (and 🗑️ for carried-over tasks) under a message so checking in is one tap."""
+def add_buttons(message_ts, drop=True):
+    """Add ✅, ❌ and 🗑️ under a task message so checking in is one tap."""
     for emoji in ("white_check_mark", "x") + (("wastebasket",) if drop else ()):
         try:
             app.client.reactions_add(channel=dm_channel_id(), timestamp=message_ts, name=emoji)
@@ -414,7 +455,13 @@ def tap_task(task, reaction, message_ts):
         if task["status"] not in storage.NOT_FINISHED:
             return  # already done or dropped
         storage.set_task_status(task["id"], "dropped")
-        dm_me("🗑️ Dropped. It won't come back.", thread_ts=message_ts)
+        note = "🗑️ Dropped. It won't come back."
+        goal = storage.current_goal()
+        if goal and goal_names_task(goal, task["task"]):
+            storage.clear_goal()
+            note += (f"\n🎯 This week's goal was about it (“{goal}”), so I cleared the goal too. "
+                     "Type “goal: ...” to set a new one.")
+        dm_me(note, thread_ts=message_ts)
 
 
 def list_progress(day):
@@ -609,7 +656,11 @@ def whats_next(say):
 
     # Nothing open (all done or skipped, or no list was sent): offer an optional bonus.
     weekday = storage.now_denver().strftime("%A")
-    bonus = brain.suggest_daily_task(weekday in SHIFT_DAYS, weekday, read_focus(), storage.recent_tasks())
+    dropped = storage.dropped_tasks()
+    bonus = brain.suggest_daily_task(weekday in SHIFT_DAYS, weekday, read_focus(), storage.recent_tasks(),
+                                     dropped=dropped)
+    if bonus and is_dropped_task(bonus, dropped):
+        bonus = None
     if any(t["status"] == "done" for t in storage.tasks_for_day(day)):
         intro = "You've finished today's list 🙌 If you feel like more, here's a bonus:"
     else:
@@ -920,6 +971,12 @@ def start_scheduler():
 if __name__ == "__main__":
     print("Starting Orbital Bot...")
     storage.setup()
+    # One time only (Dec 2026): side income is online only now, so the cafe phone call and
+    # in-person visits are dropped for good, and a weekly goal about them is cleared.
+    cleanup = storage.cleanup_once(
+        "cleanup_2026_12_cafe_calls", ["red rooster", "406-839-2884", "hog wild", "cajun phatty"])
+    if cleanup:
+        print(f"One-time cleanup: dropped {cleanup['dropped']} cafe task(s); goal cleared: {cleanup['goal_cleared']}.")
     start_scheduler()
     dm_me("Hi Alexander! Orbital Bot is online. ✅ Type “help” to see what I can do.")
     print("Orbital Bot is running. Leave this window open. Press Ctrl+C to stop.")

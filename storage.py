@@ -264,6 +264,26 @@ def carry_over_to(day):
     return [get_task(i) for i in new_ids]
 
 
+def dropped_tasks(days=90):
+    """Tasks Alexander dropped with 🗑️ in the last `days` days, newest first, each text once.
+
+    The bot keeps these so it never suggests a dropped task again (before this, a dropped task
+    could come back once it fell out of the short "recent tasks" list).
+    """
+    since = (now_denver().date() - timedelta(days=days)).isoformat()
+    with connect() as db:
+        rows = db.execute(
+            "SELECT task FROM tasks WHERE status = 'dropped' AND day >= ? ORDER BY day DESC, id DESC",
+            (since,),
+        ).fetchall()
+    seen, result = set(), []
+    for row in rows:
+        if row["task"] not in seen:
+            seen.add(row["task"])
+            result.append(row["task"])
+    return result
+
+
 def recent_tasks(limit=10):
     """The last few tasks, newest first (so the bot doesn't repeat itself)."""
     with connect() as db:
@@ -469,6 +489,12 @@ def current_goal():
     return row["main_goal"] if row else None
 
 
+def clear_goal():
+    """Remove this week's main goal (used when Alexander drops a task the goal was about)."""
+    with connect() as db:
+        db.execute("UPDATE recaps SET main_goal = NULL WHERE week_start >= ?", (last_week_start(),))
+
+
 def set_goal(goal):
     """Alexander chose their own main goal for this week."""
     with connect() as db:
@@ -477,3 +503,27 @@ def set_goal(goal):
             "ON CONFLICT(week_start) DO UPDATE SET main_goal = excluded.main_goal",
             (last_week_start(), goal),
         )
+
+
+# ---------- One-time cleanups ----------
+
+def cleanup_once(name, words):
+    """Drop every unfinished task that mentions any of `words`, and clear this week's goal if it
+    mentions them too. Runs only once per `name` (remembered in settings). Returns what it did.
+    """
+    if get_setting(name)[0]:
+        return None
+    words = [w.lower() for w in words]
+    mentions = lambda text: any(w in (text or "").lower() for w in words)
+    dropped = 0
+    with connect() as db:
+        for row in db.execute("SELECT id, task FROM tasks WHERE status IN ('sent', 'skipped')").fetchall():
+            if mentions(row["task"]):
+                db.execute("UPDATE tasks SET status = 'dropped' WHERE id = ?", (row["id"],))
+                dropped += 1
+    goal = current_goal()
+    goal_cleared = bool(goal and mentions(goal))
+    if goal_cleared:
+        clear_goal()
+    set_setting(name, "done")
+    return {"dropped": dropped, "goal_cleared": goal_cleared}
