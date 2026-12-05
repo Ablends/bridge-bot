@@ -3,6 +3,26 @@ The bot reads this file every morning to pick my task. Update it whenever things
 Last updated: 5 Dec 2026
 Tip: you can also DM the bot "class: ..." and "step done" instead of editing this file.
 
+THE 3 LANES (added 4 Dec; the big picture every task should fit)
+The long-term goal: retire well, not broke. Every task belongs to one of three lanes:
+1. MONEY NOW: hardware sales, written website-audit pitches, flyers and posters, UserTesting. Keeps the
+   lights on while he builds.
+2. THE CAREER: UX course -> Fernly as the portfolio piece -> a job as an AI product designer.
+3. THINGS HE OWNS: Orbital Roots, his book series, his art, and later the Global News Feed app (parked).
+   What can pay him later without trading hours.
+THE FILTER for any new idea: "Does this make money now, build the career, or build something I own?"
+If none of those, park it.
+
+START ANCHOR (added 4 Dec, his pick)
+Mon/Tue/Wed: after coffee and sitting down at my desk, I open the Orbital Roots voice chat and say
+"What's my one thing today?" Rule: just open it and do 2 minutes. The start doesn't depend on the bot or pings.
+A sticky note at the desk says: "Coffee -> desk -> talk to Claude -> one thing."
+
+HOW HE SELLS (added 4 Dec; narrowed 5 Dec by the SIDE INCOME RULE below)
+Selling and talking to people is hard for him and still being learned. Use written and online options only:
+eBay listings, written pitches sent by email or mail, Craigslist marked "text or email only, no calls".
+No phone calls and no in-person drop-offs unless he asks for one himself.
+
 PRIORITY RIGHT NOW: MONEY + FINISHING COURSE 2 (updated 5 Dec from his Dec 4 plan; overrides older notes)
 He needs extra income. He CAN'T add extra work shifts (school, kids, Mondays are for his grandma), so
 never suggest more shifts.

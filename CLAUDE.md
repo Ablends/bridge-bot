@@ -33,6 +33,9 @@
 - Career plan (Dec 4): product designer for AI and automation tools within the year; certificate first, then two
   case studies on a live portfolio site, then apply. Live doc: https://claude.ai/artifact/KoaSrGeFFP7od5LzTSNkaY.
   Dec 4 Duet handover (decisions + plans): https://claude.ai/artifact/HXJvzyNhnT56RzCBGn5XZv
+- **The 3 lanes (4 Dec):** money now / the career (AI product designer) / things he owns (Orbital Roots, books, art; Global News Feed parked here).
+  Filter for new ideas: "Does this make money now, build the career, or build something I own?" If not, park it.
+  Full text in my-focus.txt ("THE 3 LANES").
 - The big-picture plan: "Orbital Roots — Business Roadmap" doc (https://claude.ai/artifact/6ijMsf4deXz5n7gDuSCohL)
   and the Command Hub (https://claude.ai/artifact/5bf2WRi8FG1SwNzsGgvx99). my-focus.txt drives the daily task.
 
@@ -92,6 +95,10 @@ tell him exactly what was saved.
 - Timing gap: the server pulls my-focus.txt at 6:45am, after the 6:35am list, so file changes show a day later
   unless he runs `git pull` or `deploy/update.sh` himself.
 - Command Hub as homepage = ROADMAP.md #7 (Jarvis), still locked. Don't start it without his go-ahead.
+- 4 Dec: Claude can't be the Jarvis he wants yet (no shared memory, pings don't reach his phone, no voice in Code).
+  Plan: voice mode in an "Orbital Roots" Claude project for talking things through; Jarvis stays parked until tools
+  catch up. He disliked calendar-event alerts; the daily "Waiting-on-you alert" scheduled task is PAUSED.
+  His frustrations go in drafts/ai-design-notes.md as AI product designer research (he writes; Claude only prompts).
 
 **Hardware being sold (eBay and Craigslist only; never Facebook)**
 - Huion Kamvas Studio 22 (KS2201): full Windows pen computer, likely the most valuable item; has pen, adapter, stand,
@@ -129,6 +136,12 @@ tell him exactly what was saved.
 
 ## How to work with Alexander
 - Tends to start lots of things and not finish them: help finish, and push back on new scope.
+- Selling and talking to people is hard for him and still being learned (4 Dec). Prefer written and online options
+  (listings, printed pitches, text-only Craigslist). Never push phone calls first.
+- Other Claude chats can't see this repo and Claude here can't see them. When he mentions something about himself
+  from another chat, offer to save it here so every session knows it.
+- Start anchor (4 Dec, his pick): Mon-Wed, coffee + sitting at his desk -> voice chat "What's my one thing today?"
+  -> 2 minutes. Give ONE next step at a time; when asked "what's my one thing", answer with exactly one.
 - Checking in must be as easy as possible (one tap, no typing).
 - Always write out the full click-by-click steps in every reply (his request, 10 Nov), including the text to
   paste. Never shorten to "see my last message" or "it's in the drafts file".
