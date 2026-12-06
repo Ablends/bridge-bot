@@ -1,8 +1,8 @@
 # Career assessment (started 28 Nov 2026)
 
-Plan: 3 neutral rounds in a separate Claude chat named "Career Assessment" (it knows nothing about him), plus the
-O*NET Interest Profiler (mynextmove.org), then round 4 (reality fit) in the home-base session, then one visual
-results page. Done on shift-day breaks and lunch, not after work. Claude promised to say plainly if results point
+Plan (changed 5 Dec): 5 rounds, all in a separate Claude chat named "Career Assessment" (it knew nothing about him
+for rounds 1-3). Round 4 = like/dislike interests (replaced the O*NET Interest Profiler, his call). Round 5 = reality
+fit. He pastes each summary here; then Claude builds one visual results page with an honest verdict. Done on shift-day breaks and lunch, not after work. Claude promised to say plainly if results point
 away from UX. Round 3 challenges are chosen by the assessor, not by him (his catch, to avoid bias).
 
 ## Round 1: what energizes him (done 3 Dec)
@@ -39,8 +39,20 @@ away from UX. Round 3 challenges are chosen by the assessor, not by him (his cat
 11. Attention to detail (codes): spotted the difference; misspoke once and corrected himself.
 12. Science and experiment design (plants): swap the plants and watch over time.
 
-## O*NET Interest Profiler
-(not yet)
+## Round 4: interests (done 6 Dec)
+Scoring: like 2, middle 1, dislike 0; five questions per area, each out of 10.
+- Organising 10: liked all five (tracking system, checking a budget for mistakes, event schedule, sorting a
+  storeroom, accurate records).
+- Investigating 9: liked reading out of curiosity, experiments, tracking down code bugs, patterns in nature; sales
+  data was a middle.
+- Creative 9: liked poster and logo design, writing stories, designing rooms, sketching ("terrible at characters"),
+  music; video editing a no.
+- Hands-on 7: liked electronics and flat-pack furniture; repairing machines and outdoor tool work middles; cooking
+  yes for a small group, no for a busy crowd.
+- Helping people 4: liked one-on-one teaching; listening and mentoring middles; disliked food bank (the smell) and
+  handling customers ("I can do it, doesn't mean I like to").
+- Leading and persuading 2: disliked pitching, managing people, negotiating, face-to-face sales; liked running his
+  own small business.
 
-## Round 4: reality fit
-(not yet, do in home-base session on a Mon-Wed)
+## Round 5: reality fit
+(not yet)
