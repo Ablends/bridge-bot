@@ -54,5 +54,16 @@ Scoring: like 2, middle 1, dislike 0; five questions per area, each out of 10.
 - Leading and persuading 2: disliked pitching, managing people, negotiating, face-to-face sales; liked running his
   own small business.
 
-## Round 5: reality fit
-(not yet)
+## Round 5: reality fit (done 10 Dec)
+- Realistically 4-8 hours a week; distraction can pull him off course.
+- Shift days Thu-Sun; two other days go to family. Only course: the Google UX certificate.
+- Goal: starting a new role by summer 2027.
+
+## Results (10 Dec)
+Page: https://claude.ai/artifact/WBnS3umUSZMQEJNqksWG7f (private). Claude's verdict, NOT his decision yet:
+- Profile is Organising / Investigating / Creative ("systems builder"); Leading and persuading lowest.
+- UX fits on its structure side (flows, layout, information), less on the interview and pitching side. A UX
+  designer job by summer is unlikely at 4-8 hrs/week.
+- Bridge by summer: an operations or inventory role at his current job (no managing people), or QA software testing.
+- Local gigs stay as side income; use show-don't-pitch methods (written sample audit left behind).
+- Open: which, if any, of these he accepts. Ask once; don't add tasks until he decides.
