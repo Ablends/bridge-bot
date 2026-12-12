@@ -65,8 +65,7 @@ When a line below says WAITING, give it as a ~5 min item on the next day's list 
 on a shift day it IS the one item unless something more urgent is already planned). The steps: Google Cloud
 > Compute Engine > VM instances > SSH on bridge-bot > type: cd ~/bridge-bot && bash deploy/update.sh
 Claude adds the WAITING line whenever it saves a bot update, and removes it once he says it's run.
-- WAITING (5 Dec): bot fix: 🗑️ on every task, dropped tasks never come back, dropping a task clears a weekly
-  goal about it, and a one-time cleanup removes the cafe-call tasks.
+(Nothing waiting. The 5 Dec bot fix was run; he confirmed 11 Dec.)
 
 RULES FOR PICKING MY TASK
 - Finish things before starting new ones. Never suggest starting something marked PARKED.

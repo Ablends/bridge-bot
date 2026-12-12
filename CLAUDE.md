@@ -60,7 +60,6 @@ tell him exactly what was saved.
   a chat, use it for that chat only. If he says he's unwell, tasks slide a day at a time without blame.
 
 **Next up, in order (shift days Thu-Sun = ONE item of up to ~15 min; updated 5 Dec)**
-- Server update for the 5 Dec bot fix (WAITING line in my-focus.txt).
 - Huion (SOLD-price check done 5 Dec): next, in a Tue/Wed block, copy art to Drive > My-Art, note specs, reset,
   photograph, list.
 - UserTesting assessment.
@@ -71,7 +70,7 @@ tell him exactly what was saved.
 **Done 5 Dec (this session)**
 - Orbital Bot fix: 🗑️ on every task; dropped tasks are remembered and never suggested again (even reworded);
   dropping a task clears a weekly goal that names it; one-time cleanup drops the cafe-call tasks and clears a
-  goal about them. Tested on a throwaway database. Not yet on the server (WAITING).
+  goal about them. Tested on a throwaway database. On the server (he confirmed 11 Dec).
 - my-focus.txt and this file updated from his Dec 4 Duet handover (online-only income, Course 2 left list).
 - Global News Feed: globe page + refresh script + schedule built and saved (not launched); World Brief scheduled
   task got his source-check rules.
@@ -87,7 +86,7 @@ tell him exactly what was saved.
   add User Research, Personas, User Journey Mapping, Competitive Analysis, Figma. Not confirmed applied.
 - 18 Nov (other chat): Fernly has NO target date; plan files and brain.py fixed; deploy/fix-fernly-recaps.py written.
 - 19 Nov: new rule "SERVER UPDATE WAITING" in my-focus.txt (see About this repo). 21 Nov: he ran the server update;
-  nothing is waiting now. Not confirmed he ran the recap fix script (he was told how to check #ship-log).
+  nothing is waiting now. Recap fix script: he isn't sure it ran; DROPPED (11 Dec), don't ask again.
 
 **The bot**
 - Sends today's whole list, one message per task with ✅ / ❌. Up to 3 new tasks Tue/Wed, 1 on other days
@@ -117,7 +116,7 @@ tell him exactly what was saved.
 - How many survey responses are in. Whether he DM'd the bot `step done` for template Step 1.
 
 **Open questions**
-- Survey only, or survey plus three 15-minute calls? Claude recommended both; not decided.
+- None. (11 Dec: he dropped the survey-vs-calls question; don't raise it again.)
 
 **Waiting on**
 - Survey responses (unlocks the survey response watcher, ROADMAP.md #1).
